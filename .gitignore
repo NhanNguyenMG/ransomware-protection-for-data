@@ -1,0 +1,26 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# AWS keys, credentials, and local secrets
+.env
+*.pem
+*.ppk
+.aws/
+credentials
