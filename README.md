@@ -1,13 +1,11 @@
 # Ransomware Protection for Data: S3 Object Lock, Versioning, and Immutable Backups
 
-Đồ án môn học **Cloud Computing** (HK1 2026–2027) — Nhóm chủ đề **Security & Compliance**.
-
 ## Thông tin chung
 
 - **Giảng viên hướng dẫn:** Huỳnh Xuân Phụng
 - **Thành viên nhóm:**
-  - Sinh viên 1 — MSSV: `24110290`
-  - Sinh viên 2 — MSSV: `24110301`
+  - Nguyễn Hiếu Kỳ Nhân — MSSV: `24110290`
+  - Hồ Công Phong — MSSV: `24110301`
 - **Môi trường triển khai:** AWS Academy Learner Lab
   - **Region:** `us-east-1` (US East — N. Virginia)
   - **IAM Role:** `LabRole`
@@ -50,8 +48,3 @@ ransomware-protection-for-data/
 | **Tuần 3** | 25/12 | Tích hợp CloudTrail (S3 Data Events), EventBridge, SNS Email và CloudWatch Alarm giám sát bất thường | Chưa bắt đầu |
 | **Tuần 4** | 01/01 | Kiểm thử tổng thể (đo MTTD, RTO, RPO), tối ưu chi phí, dọn dẹp tài nguyên, hoàn thiện báo cáo và video demo | Chưa bắt đầu |
 
-## Quy trình làm việc với Git Branch
-
-1. Nhánh `main` giữ bản ổn định dùng để nộp báo cáo.
-2. Mỗi đầu việc tách nhánh riêng từ `main` (ví dụ: `week1/aws-foundation`, `week1/architecture-report`).
-3. Sau khi hoàn thành và kiểm tra, tạo **Pull Request** để thành viên còn lại review và merge vào `main`.
