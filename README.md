@@ -25,18 +25,18 @@ Xây dựng kiến trúc bảo vệ dữ liệu nhiều lớp trước tấn cô
 
 ```text
 ransomware-protection-for-data/
-├── README.md                  # Tài liệu tổng quan đồ án và quy trình làm việc
-├── .gitignore                 # Loại trừ file IDE (.idea/), file tạm và khóa bí mật
+├── README.md                  
+├── .gitignore                 
 ├── docs/
-│   ├── architecture/          # Sơ đồ kiến trúc hệ thống (.drawio và ảnh .png)
-│   └── reports/               # Báo cáo tiến độ và Worklog theo từng tuần
+│   ├── architecture/          # Sơ đồ kiến trúc hệ thống
+│   └── reports/               # Báo cáo tiến độ theo từng tuần
 ├── configs/
-│   └── week1/                 # File cấu hình JSON xuất thực tế từ AWS CLI
+│   └── week1/                 # File cấu hình JSON từ AWS CLI
 ├── policies/                  # File JSON cho S3 Bucket Policy và EventBridge Rules
 ├── scripts/                   # Script Python mô phỏng ransomware và khôi phục dữ liệu
-├── sample_data/               # Bộ dữ liệu mẫu dùng cho kiểm thử
+├── sample_data/               # Bộ dữ liệu mẫu
 └── evidence/
-    └── week1/                 # Ảnh chụp minh chứng AWS Console / CloudShell theo tuần
+    └── week1/                 # Ảnh chụp minh chứng theo tuần
 ```
 
 ## Lộ trình thực hiện 4 tuần
