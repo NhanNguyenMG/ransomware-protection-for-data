@@ -1,0 +1,21 @@
+{
+    "KeyMetadata": {
+        "AWSAccountId": "412337355379",
+        "KeyId": "ea6d89c4-8ca2-469c-b7af-34f73f8991e2",
+        "Arn": "arn:aws:kms:us-east-1:412337355379:key/ea6d89c4-8ca2-469c-b7af-34f73f8991e2",
+        "CreationDate": "2026-12-08T07:40:31.029000+00:00",
+        "Enabled": true,
+        "Description": "CMK for S3 ransomware protection lab",
+        "KeyUsage": "ENCRYPT_DECRYPT",
+        "KeyState": "Enabled",
+        "Origin": "AWS_KMS",
+        "KeyManager": "CUSTOMER",
+        "CustomerMasterKeySpec": "SYMMETRIC_DEFAULT",
+        "KeySpec": "SYMMETRIC_DEFAULT",
+        "EncryptionAlgorithms": [
+            "SYMMETRIC_DEFAULT"
+        ],
+        "MultiRegion": false,
+        "CurrentKeyMaterialId": "fa6c60f9aeca8c36b421f96c1a5cd9d42631b09ce0319ada72d9740fa08f7129"
+    }
+}

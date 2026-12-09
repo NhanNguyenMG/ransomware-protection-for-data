@@ -1,0 +1,6 @@
+customer_id,full_name,email,tier,account_balance_usd,status
+CUST-1001,Alice Nguyen,alice.nguyen@example.com,Enterprise,45200.50,Active
+CUST-1002,Bao Tran,bao.tran@example.com,Business,12850.00,Active
+CUST-1003,Chau Le,chau.le@example.com,Enterprise,68900.75,Active
+CUST-1004,Duc Pham,duc.pham@example.com,Standard,3400.25,Active
+CUST-1005,Giang Vo,giang.vo@example.com,Business,19600.00,Active

@@ -1,0 +1,16 @@
+ENTERPRISE SERVICE AGREEMENT
+Contract Reference: AGR-2026-001
+Effective Date: 2026-01-01
+Expiration Date: 2027-12-31
+
+Parties:
+- Provider: Cloud Security Demo Corp
+- Client: Acme Logistics Vietnam JSC
+
+Scope of Services:
+1. Managed cloud storage and encrypted archival hosting in AWS us-east-1.
+2. Recovery Point Objective (RPO) target: <= 24 hours via AWS Backup; near-zero via S3 Versioning.
+3. Recovery Time Objective (RTO) target: <= 15 minutes for critical production datasets.
+
+Integrity Verification:
+Original version archived under S3 Versioning and protected against unauthorized modification.

@@ -1,0 +1,70 @@
+{
+    "Versions": [
+        {
+            "ETag": "\"4d84c71ae2a6d27a1110128782c16571\"",
+            "ChecksumAlgorithm": [
+                "CRC32"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 0,
+            "StorageClass": "STANDARD",
+            "Key": "production/",
+            "VersionId": "L3oDFPbWwoD25nZ2KoF7dVDs00yLFPSW",
+            "IsLatest": true,
+            "LastModified": "2026-12-08T08:10:39+00:00",
+            "Owner": {
+                "ID": "943af251fa060d5703a6791fb9b376390ad576d6152455c2c6e331bf973a144c"
+            }
+        },
+        {
+            "ETag": "\"e6af8137f51c1b650de8034ac76fce74\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 603,
+            "StorageClass": "STANDARD",
+            "Key": "production/contract_01.txt",
+            "VersionId": "EXMH0t9LbUDUQCkrm.7tqnGlzwJ63f94",
+            "IsLatest": true,
+            "LastModified": "2026-12-08T08:11:14+00:00",
+            "Owner": {
+                "ID": "943af251fa060d5703a6791fb9b376390ad576d6152455c2c6e331bf973a144c"
+            }
+        },
+        {
+            "ETag": "\"f723f380925183600342dbdfc266b739\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 394,
+            "StorageClass": "STANDARD",
+            "Key": "production/customer_records.csv",
+            "VersionId": "2a7bWv.hoaZg0SveFIcgsOOpMUDWeFKb",
+            "IsLatest": true,
+            "LastModified": "2026-12-08T08:11:15+00:00",
+            "Owner": {
+                "ID": "943af251fa060d5703a6791fb9b376390ad576d6152455c2c6e331bf973a144c"
+            }
+        },
+        {
+            "ETag": "\"9c452432a0ef26d3e72d71b9fa30cd96\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 599,
+            "StorageClass": "STANDARD",
+            "Key": "production/financial_q4.txt",
+            "VersionId": "uEeQITwedudcZmrXw2Wijlv1NzTLRMKY",
+            "IsLatest": true,
+            "LastModified": "2026-12-08T08:11:15+00:00",
+            "Owner": {
+                "ID": "943af251fa060d5703a6791fb9b376390ad576d6152455c2c6e331bf973a144c"
+            }
+        }
+    ],
+    "RequestCharged": null,
+    "Prefix": "production/"
+}

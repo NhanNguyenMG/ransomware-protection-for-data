@@ -1,0 +1,17 @@
+CONFIDENTIAL - Q4 2026 FINANCIAL SUMMARY REPORT
+Organization: Cloud Security Demo Corp
+Document ID: FIN-2026-Q4-001
+Classification: Critical Business Data (Ransomware Protection Scope)
+
+1. Revenue Overview
+   - Total Q4 Gross Revenue: $1,245,000.00
+   - Recurring Cloud Subscriptions: $980,000.00
+   - Professional Services: $265,000.00
+
+2. Operating Margin
+   - Net Operating Margin: 24.6%
+   - Reserve Allocation: $310,000.00
+
+3. Compliance Notice
+   This document must remain protected with S3 Versioning, SSE-KMS encryption,
+   and immutable backup snapshots in accordance with security policy.
