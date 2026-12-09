@@ -1,0 +1,32 @@
+{
+    "VpcEndpoints": [
+        {
+            "VpcEndpointId": "vpce-08052b02177499b99",
+            "VpcEndpointType": "Gateway",
+            "VpcId": "vpc-0853cd34eb479d770",
+            "ServiceName": "com.amazonaws.us-east-1.s3",
+            "State": "available",
+            "PolicyDocument": "{\"Version\":\"2008-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":\"*\",\"Resource\":\"*\"}]}",
+            "RouteTableIds": [],
+            "SubnetIds": [],
+            "Groups": [],
+            "IpAddressType": "ipv4",
+            "DnsOptions": {
+                "DnsRecordIpType": "service-defined"
+            },
+            "PrivateDnsEnabled": false,
+            "RequesterManaged": false,
+            "NetworkInterfaceIds": [],
+            "DnsEntries": [],
+            "CreationTimestamp": "2026-12-08T07:32:21+00:00",
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "ransomware-lab-vpce-s3"
+                }
+            ],
+            "OwnerId": "412337355379",
+            "ServiceRegion": "us-east-1"
+        }
+    ]
+}

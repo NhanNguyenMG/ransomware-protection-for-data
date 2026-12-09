@@ -1,0 +1,39 @@
+{
+    "Vpcs": [
+        {
+            "OwnerId": "412337355379",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+                {
+                    "AssociationId": "vpc-cidr-assoc-063afd34f62fc1640",
+                    "CidrBlock": "10.0.0.0/16",
+                    "CidrBlockState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "IsDefault": false,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "ransomware-lab-vpc"
+                },
+                {
+                    "Key": "Project",
+                    "Value": "RansomwareProtection"
+                },
+                {
+                    "Key": "Owner",
+                    "Value": "24110290-24110301"
+                }
+            ],
+            "BlockPublicAccessStates": {
+                "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-0853cd34eb479d770",
+            "State": "available",
+            "CidrBlock": "10.0.0.0/16",
+            "DhcpOptionsId": "dopt-063315f069452e81f"
+        }
+    ]
+}
