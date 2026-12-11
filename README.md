@@ -36,7 +36,7 @@ ransomware-protection-for-data/
 ├── scripts/                   # Script Python mô phỏng ransomware và khôi phục dữ liệu
 ├── sample_data/               # Bộ dữ liệu mẫu
 └── evidence/
-    └── week1/                 # Ảnh chụp minh chứng theo tuần
+    └── week-1/                # Ảnh chụp minh chứng theo tuần
 ```
 
 ## Lộ trình thực hiện 4 tuần
