@@ -1,0 +1,54 @@
+{
+  "method": "S3 Versioning (copy_object from clean VersionId)",
+  "bucket": "ransomware-lab-data-24110290-2026",
+  "prefix": "production/",
+  "recovery_started_utc": "2026-12-15T08:31:10.381477+00:00",
+  "recovery_completed_utc": "2026-12-15T08:31:10.721141+00:00",
+  "rto_seconds": 0.34,
+  "rpo": "0 seconds (near-zero for all versioned objects uploaded before attack)",
+  "files_restored": 3,
+  "all_checksums_matched": true,
+  "restored_actions": [
+    {
+      "key": "production/contract_01.txt",
+      "source_clean_version_id": "EXMH0t9LbUDUQCkrm.7tqnGlzwJ63f94",
+      "restored_latest_version_id": "bwn7TCIQG2L7L1MMZaD7tYUXEOqP7ux9"
+    },
+    {
+      "key": "production/customer_records.csv",
+      "source_clean_version_id": "2a7bWv.hoaZg0SveFIcgsOOpMUDWeFKb",
+      "restored_latest_version_id": "wVN16aaWLSyqJe5pNVv856zGZJ22EwZz"
+    },
+    {
+      "key": "production/financial_q4.txt",
+      "source_clean_version_id": "uEeQITwedudcZmrXw2Wijlv1NzTLRMKY",
+      "restored_latest_version_id": "EBNj9BeEbH5TCSV9mkHlpSFh0rcEGK36"
+    }
+  ],
+  "integrity_verification": [
+    {
+      "key": "production/contract_01.txt",
+      "expected_sha256": "bdb6ee8451b8c1f62d374059c291529269cd6ff10fa3a0b89d03a5f170ad1a03",
+      "actual_sha256": "bdb6ee8451b8c1f62d374059c291529269cd6ff10fa3a0b89d03a5f170ad1a03",
+      "size_bytes": 603,
+      "restored_version_id": "bwn7TCIQG2L7L1MMZaD7tYUXEOqP7ux9",
+      "integrity_match": true
+    },
+    {
+      "key": "production/customer_records.csv",
+      "expected_sha256": "b9d2f0624bf69373e70fcc008fd4679d5e5fa735e879259ad59a68959ba8ac89",
+      "actual_sha256": "b9d2f0624bf69373e70fcc008fd4679d5e5fa735e879259ad59a68959ba8ac89",
+      "size_bytes": 394,
+      "restored_version_id": "wVN16aaWLSyqJe5pNVv856zGZJ22EwZz",
+      "integrity_match": true
+    },
+    {
+      "key": "production/financial_q4.txt",
+      "expected_sha256": "d663e5a6a63be5d9fa6966f49e4c4ad4570efaeea6aeed1cf0747fcd00641554",
+      "actual_sha256": "d663e5a6a63be5d9fa6966f49e4c4ad4570efaeea6aeed1cf0747fcd00641554",
+      "size_bytes": 599,
+      "restored_version_id": "EBNj9BeEbH5TCSV9mkHlpSFh0rcEGK36",
+      "integrity_match": true
+    }
+  ]
+}
