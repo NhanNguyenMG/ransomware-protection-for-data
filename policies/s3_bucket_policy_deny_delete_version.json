@@ -1,0 +1,29 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "DenyPermanentVersionDeleteWithoutMFA",
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "s3:DeleteObjectVersion",
+            "Resource": "arn:aws:s3:::ransomware-lab-data-24110290-2026/*",
+            "Condition": {
+                "BoolIfExists": {
+                    "aws:MultiFactorAuthPresent": "false"
+                }
+            }
+        },
+        {
+            "Sid": "DenySuspendVersioningWithoutMFA",
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "s3:PutBucketVersioning",
+            "Resource": "arn:aws:s3:::ransomware-lab-data-24110290-2026",
+            "Condition": {
+                "BoolIfExists": {
+                    "aws:MultiFactorAuthPresent": "false"
+                }
+            }
+        }
+    ]
+}
