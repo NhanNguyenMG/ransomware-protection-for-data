@@ -1,0 +1,29 @@
+{
+    "RecoveryPoints": [
+        {
+            "RecoveryPointArn": "arn:aws:backup:us-east-1:412337355379:recovery-point:ransomware-lab-data-24110290-2026-20261215071129-1eb30b8b",
+            "BackupVaultName": "ransomware-backup-vault",
+            "BackupVaultArn": "arn:aws:backup:us-east-1:412337355379:backup-vault:ransomware-backup-vault",
+            "ResourceArn": "arn:aws:s3:::ransomware-lab-data-24110290-2026",
+            "ResourceType": "S3",
+            "IamRoleArn": "arn:aws:iam::412337355379:role/LabRole",
+            "Status": "COMPLETED",
+            "CreationDate": "2026-12-15T07:11:29.222000+00:00",
+            "InitiationDate": "2026-12-15T07:11:29.395000+00:00",
+            "CompletionDate": "2026-12-15T07:37:30.487000+00:00",
+            "BackupSizeInBytes": 0,
+            "CalculatedLifecycle": {
+                "DeleteAt": "2026-12-22T07:11:29.222000+00:00"
+            },
+            "Lifecycle": {
+                "DeleteAfterDays": 7
+            },
+            "EncryptionKeyArn": "arn:aws:kms:us-east-1:412337355379:key/ea6d89c4-8ca2-469c-b7af-34f73f8991e2",
+            "IsEncrypted": true,
+            "LastRestoreTime": "2026-12-15T08:48:48.009000+00:00",
+            "IsParent": false,
+            "ResourceName": "ransomware-lab-data-24110290-2026",
+            "VaultType": "BACKUP_VAULT"
+        }
+    ]
+}

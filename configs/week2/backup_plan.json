@@ -1,0 +1,44 @@
+{
+    "BackupPlan": {
+        "BackupPlanName": "ransomware-s3-backup-plan",
+        "Rules": [
+            {
+                "RuleName": "daily-s3-backup-rule",
+                "TargetBackupVaultName": "ransomware-backup-vault",
+                "ScheduleExpression": "cron(30 0 ? * * *)",
+                "StartWindowMinutes": 480,
+                "CompletionWindowMinutes": 10080,
+                "Lifecycle": {
+                    "DeleteAfterDays": 7
+                },
+                "RecoveryPointTags": {},
+                "RuleId": "38a7498d-2a3a-478e-a9fc-54e412b347a4",
+                "EnableContinuousBackup": false,
+                "ScheduleExpressionTimezone": "Asia/Saigon"
+            }
+        ],
+        "AdvancedBackupSettings": [
+            {
+                "ResourceType": "S3",
+                "BackupOptions": {
+                    "BackupACLs": "enabled",
+                    "BackupObjectTags": "enabled"
+                }
+            }
+        ]
+    },
+    "BackupPlanId": "2385dcc1-a718-4c91-9d62-66ea7dc5a21c",
+    "BackupPlanArn": "arn:aws:backup:us-east-1:412337355379:backup-plan:2385dcc1-a718-4c91-9d62-66ea7dc5a21c",
+    "VersionId": "ZWZkYjVlNTEtMzQyYy00YzM5LWI0NzAtYjk5ODA3ZmNjOTY2",
+    "CreatorRequestId": "3f7c97cb-0542-46f6-a1d9-ce7a54b939ce",
+    "CreationDate": "2026-12-15T07:16:17.064000+00:00",
+    "AdvancedBackupSettings": [
+        {
+            "ResourceType": "S3",
+            "BackupOptions": {
+                "BackupACLs": "enabled",
+                "BackupObjectTags": "enabled"
+            }
+        }
+    ]
+}
