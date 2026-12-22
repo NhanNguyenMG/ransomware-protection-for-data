@@ -1,0 +1,9 @@
+{
+    "Name": "detect-s3-ransomware-activity",
+    "Arn": "arn:aws:events:us-east-1:412337355379:rule/detect-s3-ransomware-activity",
+    "EventPattern": "{\"source\":[\"aws.s3\"],\"detail-type\":[\"AWS API Call via CloudTrail\"],\"detail\":{\"eventSource\":[\"s3.amazonaws.com\"],\"eventName\":[\"PutObject\",\"DeleteObject\",\"DeleteObjects\",\"PutBucketVersioning\",\"DeleteBucketPolicy\",\"PutBucketPolicy\"],\"requestParameters\":{\"bucketName\":[\"ransomware-lab-data-24110290-2026\"]}}}",
+    "State": "ENABLED",
+    "Description": "Detect suspicious S3 write, delete, and policy tampering events on ransomware lab bucket",
+    "EventBusName": "default",
+    "CreatedBy": "412337355379"
+}

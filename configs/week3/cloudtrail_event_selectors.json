@@ -1,0 +1,18 @@
+{
+    "TrailARN": "arn:aws:cloudtrail:us-east-1:412337355379:trail/ransomware-s3-audit-trail",
+    "EventSelectors": [
+        {
+            "ReadWriteType": "WriteOnly",
+            "IncludeManagementEvents": true,
+            "DataResources": [
+                {
+                    "Type": "AWS::S3::Object",
+                    "Values": [
+                        "arn:aws:s3:::ransomware-lab-data-24110290-2026/"
+                    ]
+                }
+            ],
+            "ExcludeManagementEventSources": []
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "metricFilters": [
+        {
+            "filterName": "S3RansomwareActivityFilter",
+            "filterPattern": "{ ($.detail.eventName = \"PutObject\") || ($.detail.eventName = \"DeleteObject\") || ($.detail.eventName = \"DeleteObjects\") || ($.detail.eventName = \"PutBucketVersioning\") || ($.detail.eventName = \"DeleteBucketPolicy\") || ($.detail.eventName = \"PutBucketPolicy\") }",
+            "metricTransformations": [
+                {
+                    "metricName": "S3SuspiciousWriteCount",
+                    "metricNamespace": "RansomwareProtectionLab",
+                    "metricValue": "1",
+                    "unit": "Count"
+                }
+            ],
+            "creationTime": 1797925254093,
+            "logGroupName": "/aws/events/ransomware-s3-alerts",
+            "applyOnTransformedLogs": false
+        }
+    ]
+}

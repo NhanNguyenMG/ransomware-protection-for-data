@@ -1,0 +1,30 @@
+{
+  "bucket": "ransomware-lab-data-24110290-2026",
+  "prefix": "production/",
+  "attack_started_utc": "2026-12-22T07:55:20.019011+00:00",
+  "attack_completed_utc": "2026-12-22T07:55:20.512774+00:00",
+  "encrypted_files": [
+    {
+      "key": "production/contract_01.txt",
+      "encrypted_version_id": "Q01f2jPyDf_433acAYgDTHoFrHHvjiRp"
+    },
+    {
+      "key": "production/customer_records.csv",
+      "encrypted_version_id": "n8mJ6a6JFv7O01omTpgXdMQpLs4GyiPV"
+    }
+  ],
+  "soft_deleted_files": [
+    {
+      "key": "production/financial_q4.txt",
+      "delete_marker": true,
+      "delete_marker_version_id": "nK5Run_gX01d8Nva7RJ27qF0JTtzXxaa"
+    }
+  ],
+  "permanent_delete_test": {
+    "target_key": "production/contract_01.txt",
+    "target_version_id": "bwn7TCIQG2L7L1MMZaD7tYUXEOqP7ux9",
+    "blocked_by_policy": true,
+    "aws_response": "AccessDenied: User: arn:aws:sts::412337355379:assumed-role/voclabs/user5694927=24110290@student.hcmute.edu.vn is not authorized to perform: s3:DeleteObjectVersion on resource: \"arn:aws:s3:::ransomware-lab-data-24110290-2026/production/contract_01.txt\" with an explicit deny in a resource-based policy"
+  },
+  "ransom_note_key": "production/README_RANSOM.txt"
+}
