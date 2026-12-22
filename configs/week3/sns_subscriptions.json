@@ -1,0 +1,11 @@
+{
+    "Subscriptions": [
+        {
+            "SubscriptionArn": "arn:aws:sns:us-east-1:412337355379:ransomware-alerts-topic:9eb5a67a-ad56-4ecd-b594-1b927d21308b",
+            "Owner": "412337355379",
+            "Protocol": "email",
+            "Endpoint": "24110290@student.hcmute.edu.vn",
+            "TopicArn": "arn:aws:sns:us-east-1:412337355379:ransomware-alerts-topic"
+        }
+    ]
+}

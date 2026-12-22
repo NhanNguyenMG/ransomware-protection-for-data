@@ -1,0 +1,15 @@
+{
+    "Trail": {
+        "Name": "ransomware-s3-audit-trail",
+        "S3BucketName": "ransomware-lab-cloudtrail-logs-24110290",
+        "IncludeGlobalServiceEvents": true,
+        "IsMultiRegionTrail": true,
+        "HomeRegion": "us-east-1",
+        "TrailARN": "arn:aws:cloudtrail:us-east-1:412337355379:trail/ransomware-s3-audit-trail",
+        "LogFileValidationEnabled": true,
+        "HasCustomEventSelectors": true,
+        "HasInsightSelectors": false,
+        "IsOrganizationTrail": false,
+        "RecursiveLogging": true
+    }
+}

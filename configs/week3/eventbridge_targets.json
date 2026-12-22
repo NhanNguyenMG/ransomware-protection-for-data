@@ -1,0 +1,13 @@
+{
+    "Targets": [
+        {
+            "Id": "Id01306279-739e-4050-9c93-c39e631a65d4",
+            "Arn": "arn:aws:sns:us-east-1:412337355379:ransomware-alerts-topic",
+            "RoleArn": "arn:aws:iam::412337355379:role/LabRole"
+        },
+        {
+            "Id": "Id99570a76-fc87-40b7-bfb0-3aab5cd83c4d",
+            "Arn": "arn:aws:logs:us-east-1:412337355379:log-group:/aws/events/ransomware-s3-alerts"
+        }
+    ]
+}
