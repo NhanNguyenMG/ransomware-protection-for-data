@@ -1,0 +1,6 @@
+customer_id,full_name,segment,city,status
+CUST-1016,Dang Gia Huy,SMB,Dong Nai,Active
+CUST-1017,Bui Khanh Linh,Enterprise,Ho Chi Minh City,Active
+CUST-1018,Do Thanh Tung,SMB,Hai Phong,Pending
+CUST-1019,Huynh My Duyen,Enterprise,Hue,Active
+CUST-1020,Phan Duc Thinh,SMB,Nha Trang,Active

@@ -1,0 +1,5 @@
+sku,product_name,warehouse,quantity,unit_price_vnd
+SKU-001,Enterprise Firewall Appliance,HCM-WH1,18,24500000
+SKU-002,Hardware Security Module Key,HCM-WH1,42,3200000
+SKU-003,Encrypted NAS 16TB Unit,HN-WH2,12,19800000
+SKU-004,Fiber Optic Transceiver 10G,DN-WH3,95,850000

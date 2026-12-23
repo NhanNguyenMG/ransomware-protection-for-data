@@ -1,0 +1,6 @@
+SECURITY AUDIT ENGAGEMENT LETTER #2026-006
+Auditor: Horizon Cyber Assurance
+Audit Period: Q4 2026
+Focus Areas: Ransomware resilience, S3 versioning controls, CloudTrail integrity.
+Deliverable: Signed compliance attestation and remediation roadmap.
+Status: Approved for synthetic training dataset.

@@ -1,0 +1,6 @@
+RANSOMWARE INCIDENT RESPONSE RUNBOOK v2.4
+Step 1: Verify SNS alert email and CloudWatch Alarm state (In alarm).
+Step 2: Isolate compromised credentials and inspect CloudTrail event timeline.
+Step 3: Execute recover_s3.py to restore clean VersionIds via copy_object.
+Step 4: Cross-verify SHA-256 checksums against baseline_manifest.json.
+Step 5: If primary bucket integrity is doubted, restore from AWS Backup Vault.
