@@ -1,0 +1,237 @@
+{
+    "Contents": [
+        {
+            "Key": "production/",
+            "LastModified": "2026-12-08T08:10:39+00:00",
+            "ETag": "\"4d84c71ae2a6d27a1110128782c16571\"",
+            "ChecksumAlgorithm": [
+                "CRC32"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 0,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/audit_summary_2026.txt",
+            "LastModified": "2026-12-23T07:47:32+00:00",
+            "ETag": "\"1454645ee55b37d59e071e790bbd2a40\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 418,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/contract_01.txt",
+            "LastModified": "2026-12-23T07:47:32+00:00",
+            "ETag": "\"9e600b83245071e39a341a2169ce1062\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 603,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/contract_02.txt",
+            "LastModified": "2026-12-23T07:47:32+00:00",
+            "ETag": "\"94b67a4f4edb78de75c26a988b938a17\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 328,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/contract_03.txt",
+            "LastModified": "2026-12-23T07:47:32+00:00",
+            "ETag": "\"84bb51d5a3562c9f2c9a15f1e10e0463\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 326,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/contract_04.txt",
+            "LastModified": "2026-12-23T07:47:32+00:00",
+            "ETag": "\"a454cb39325fc9b3f25ffadb13d35d3f\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 316,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/contract_05.txt",
+            "LastModified": "2026-12-23T07:47:32+00:00",
+            "ETag": "\"827fad830dec7755332a8e0d4cbf5cf6\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 325,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/contract_06.txt",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"7557b8e6082d31b40cdca978ec84415c\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 297,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/customer_batch_02.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"f873341a242e5a7a5f5591d24e653b90\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 287,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/customer_batch_03.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"23843b0665403ef8735d0841435a46d2\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 284,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/customer_batch_04.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"acf31c3a6fd8bd96ff4d8544f2d0b1ad\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 294,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/customer_records.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"8ea9c140ade10bea42a0fb4da37bd0c2\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 394,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/financial_q1.txt",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"d5f9daff287359ee5e71cb9959efae76\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 265,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/financial_q2.txt",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"5a4d0db95d9d0815e02284056ec56f0d\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 265,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/financial_q3.txt",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"898a2c52085a77a26c14d63390754532\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 265,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/financial_q4.txt",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"bf4b2dded18b98861ebf3efb273d1a4a\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 599,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/incident_runbook.txt",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"ef39faf38c154cedb4f5203005a44d55\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 416,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/inventory_snapshot.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"3575c2b9517ae265a31775e13c220c12\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 269,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/invoice_2026_01.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"31a9c23fbdeab6ac59eddfe49ed96052\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 252,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/invoice_2026_02.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"e5ce5eade0d02cc4bc9acf8945d63c9b\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 255,
+            "StorageClass": "STANDARD"
+        },
+        {
+            "Key": "production/invoice_2026_03.csv",
+            "LastModified": "2026-12-23T07:47:33+00:00",
+            "ETag": "\"124319156a908df338a44acdeadd853c\"",
+            "ChecksumAlgorithm": [
+                "CRC64NVME"
+            ],
+            "ChecksumType": "FULL_OBJECT",
+            "Size": 255,
+            "StorageClass": "STANDARD"
+        }
+    ],
+    "RequestCharged": null,
+    "Prefix": "production/"
+}

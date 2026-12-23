@@ -1,0 +1,46 @@
+{
+    "Parameters": [
+        {
+            "ParameterKey": "LabRoleArn",
+            "NoEcho": false,
+            "Description": "Pre-existing AWS Academy Learner Lab IAM Role ARN (e.g. arn:aws:iam::412337355379:role/LabRole)."
+        },
+        {
+            "ParameterKey": "AlertEmail",
+            "DefaultValue": "24110290@student.hcmute.edu.vn",
+            "NoEcho": false,
+            "Description": "Email address that receives SNS ransomware alerts and CloudWatch Alarm notifications."
+        },
+        {
+            "ParameterKey": "StackSuffix",
+            "DefaultValue": "cfn-2026",
+            "NoEcho": false,
+            "Description": "Short lowercase suffix to avoid naming collisions with manually created lab resources."
+        },
+        {
+            "ParameterKey": "ProjectTag",
+            "DefaultValue": "RansomwareProtection",
+            "NoEcho": false,
+            "Description": "Project tag value applied across all supported resources."
+        },
+        {
+            "ParameterKey": "OwnerTag",
+            "DefaultValue": "24110290-24110301",
+            "NoEcho": false,
+            "Description": "Owner tag value identifying both team members."
+        },
+        {
+            "ParameterKey": "AlarmThreshold",
+            "DefaultValue": "3",
+            "NoEcho": false,
+            "Description": "Minimum suspicious S3 write/delete/policy events within 1 minute to trigger CloudWatch Alarm."
+        },
+        {
+            "ParameterKey": "StudentId",
+            "DefaultValue": "24110290",
+            "NoEcho": false,
+            "Description": "Student ID used to generate globally unique S3 bucket names and resource suffixes."
+        }
+    ],
+    "Description": "Ransomware Protection for Data (AWS Academy Learner Lab Edition): Deploys VPC + S3 Gateway Endpoint, KMS CMK, S3 Versioning + SSE-KMS + Simulated MFA-Delete Bucket Policy, AWS Backup Vault & Daily Plan (LabRole), CloudTrail S3 Data Events (Write-Only), SNS Email Alerting, EventBridge Detection Rule (LabRole), and CloudWatch Logs/MetricFilter/Alarm.\n"
+}

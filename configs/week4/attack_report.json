@@ -1,0 +1,98 @@
+{
+  "bucket": "ransomware-lab-data-24110290-2026",
+  "prefix": "production/",
+  "attack_started_utc": "2026-12-23T07:40:02.872127+00:00",
+  "attack_completed_utc": "2026-12-23T07:40:04.471317+00:00",
+  "encrypted_files": [
+    {
+      "key": "production/audit_summary_2026.txt",
+      "encrypted_version_id": "eTzmU.nx3cgoJLaATQbhUr1W8WCg4sRb"
+    },
+    {
+      "key": "production/contract_01.txt",
+      "encrypted_version_id": "pMUNIDCVMTSDpkO7T5cyppINDLrvsMTK"
+    },
+    {
+      "key": "production/contract_02.txt",
+      "encrypted_version_id": "ktsaRFmiObWzepOWRmm_cMF1BD7_9zCA"
+    },
+    {
+      "key": "production/contract_03.txt",
+      "encrypted_version_id": "mGK2q5SqDyvJhW60U2I7nZyPlieazOZL"
+    },
+    {
+      "key": "production/contract_04.txt",
+      "encrypted_version_id": "l7F7YDhUASG_CGSFqD1EK5quX7lzKAMh"
+    },
+    {
+      "key": "production/contract_05.txt",
+      "encrypted_version_id": "Ae_yvWWFuSYFVoA_qDB67mGBhlGjx0jL"
+    },
+    {
+      "key": "production/contract_06.txt",
+      "encrypted_version_id": "M3JFU4heZOm1IXvDXU1DltHTGAhKjS3Q"
+    },
+    {
+      "key": "production/customer_batch_02.csv",
+      "encrypted_version_id": "DflM5qSMBEd.VEQ2OC_s90AX_DQNQGYg"
+    },
+    {
+      "key": "production/customer_batch_03.csv",
+      "encrypted_version_id": "dzsIVtg30crNgcklmeT0gmYukiv6fpeF"
+    },
+    {
+      "key": "production/customer_batch_04.csv",
+      "encrypted_version_id": "CvtNydTOo6I65M57h3lvVgWtr8z22QeM"
+    },
+    {
+      "key": "production/customer_records.csv",
+      "encrypted_version_id": "BYhUux2NO03e3Cw0fkObjtNQoKOkS6wu"
+    },
+    {
+      "key": "production/financial_q1.txt",
+      "encrypted_version_id": "i7LQ1LurOZNHO1.ks3t1LqjSjvTZiBEq"
+    },
+    {
+      "key": "production/financial_q2.txt",
+      "encrypted_version_id": "Gsh5pQwd2aVNL.Sk9Ad_ui5l8O8gnaS0"
+    },
+    {
+      "key": "production/financial_q3.txt",
+      "encrypted_version_id": "e4n2zF8rdfjIfnTpqCUih4SOwD2knUzf"
+    },
+    {
+      "key": "production/financial_q4.txt",
+      "encrypted_version_id": "mWRM9AxMiCSIMxb29HKQfv3SWa7C3tOJ"
+    },
+    {
+      "key": "production/incident_runbook.txt",
+      "encrypted_version_id": "EK2bNohaWVIW9f4Udbn1UvR_7BAL2BkD"
+    },
+    {
+      "key": "production/inventory_snapshot.csv",
+      "encrypted_version_id": "4MlLKd_wg68IiisH__Xo.vDm3VSFXBRz"
+    },
+    {
+      "key": "production/invoice_2026_01.csv",
+      "encrypted_version_id": ".Ik.70gilTsMq4vMAm8t6JI7gjM4SMMB"
+    },
+    {
+      "key": "production/invoice_2026_02.csv",
+      "encrypted_version_id": "JXQ8ByysDJka3onF.MKKMC1BfGzab8Dt"
+    }
+  ],
+  "soft_deleted_files": [
+    {
+      "key": "production/invoice_2026_03.csv",
+      "delete_marker": true,
+      "delete_marker_version_id": "uvH4QhhWfhEgzirIWqBoZ7NYP3LZYkIS"
+    }
+  ],
+  "permanent_delete_test": {
+    "target_key": "production/audit_summary_2026.txt",
+    "target_version_id": "gLlmRBByWPLxreaiCPMp9jnBfS6V0DJN",
+    "blocked_by_policy": true,
+    "aws_response": "AccessDenied: User: arn:aws:sts::412337355379:assumed-role/voclabs/user5694927=24110290@student.hcmute.edu.vn is not authorized to perform: s3:DeleteObjectVersion on resource: \"arn:aws:s3:::ransomware-lab-data-24110290-2026/production/audit_summary_2026.txt\" with an explicit deny in a resource-based policy"
+  },
+  "ransom_note_key": "production/README_RANSOM.txt"
+}

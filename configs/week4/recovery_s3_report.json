@@ -1,0 +1,275 @@
+{
+  "method": "S3 Versioning (copy_object from clean VersionId)",
+  "bucket": "ransomware-lab-data-24110290-2026",
+  "prefix": "production/",
+  "recovery_started_utc": "2026-12-23T07:47:31.504200+00:00",
+  "recovery_completed_utc": "2026-12-23T07:47:32.907029+00:00",
+  "rto_seconds": 1.403,
+  "rpo": "0 seconds (near-zero for all versioned objects uploaded before attack)",
+  "files_restored": 20,
+  "all_checksums_matched": true,
+  "restored_actions": [
+    {
+      "key": "production/audit_summary_2026.txt",
+      "source_clean_version_id": "gLlmRBByWPLxreaiCPMp9jnBfS6V0DJN",
+      "restored_latest_version_id": "AHCazdWtfnST2q0p6UKv.cIdXeCHDKu8"
+    },
+    {
+      "key": "production/contract_01.txt",
+      "source_clean_version_id": "vW3pMd1Y53whM6IJpT738lntNeKfpPDj",
+      "restored_latest_version_id": "K.E5I3KgZOx5o4_CP7TuArmkVMuzZWRw"
+    },
+    {
+      "key": "production/contract_02.txt",
+      "source_clean_version_id": "tjfeUXCZcO97M459CqlgnLFkZunUv5k8",
+      "restored_latest_version_id": "h3EjjMif1YxHflr.94gqDB_BMXPht7hy"
+    },
+    {
+      "key": "production/contract_03.txt",
+      "source_clean_version_id": "cbkKQL9xWbXaLZOpxMKARC69V4TauRyY",
+      "restored_latest_version_id": "1b_8NDShu20SN6VFOwRvZNthI93TV8_v"
+    },
+    {
+      "key": "production/contract_04.txt",
+      "source_clean_version_id": "ZUHEslT.pCnGandH0sc4f2zyJP.iwm6X",
+      "restored_latest_version_id": "WT.FarQ5C2muTnViCOOQuBac9D.NUi7X"
+    },
+    {
+      "key": "production/contract_05.txt",
+      "source_clean_version_id": "EPrStMuNJ8Y.JldhV.RYG8oK.RRHkROM",
+      "restored_latest_version_id": "rY0QHctOJrPhLQvE9_QpP.YqrZ0FbKGw"
+    },
+    {
+      "key": "production/contract_06.txt",
+      "source_clean_version_id": "o5d_C5cCG0sqPi362hm2S.VKM0e2sihE",
+      "restored_latest_version_id": "ONFp1MPCY_bS6aMY4FhfPZ0fBZO_7EpW"
+    },
+    {
+      "key": "production/customer_batch_02.csv",
+      "source_clean_version_id": "Bn8J_Lc396nXr6bdUcq_OcCgfynd2csZ",
+      "restored_latest_version_id": "31DqdKy_LsJMqyUHv0rCahRpCcP9XwBm"
+    },
+    {
+      "key": "production/customer_batch_03.csv",
+      "source_clean_version_id": "j1uTi2VJMSgarfKOswy292aWz.kBuexd",
+      "restored_latest_version_id": "PYBHVSBksFPbjSmk40TbFC.pcbm1aB41"
+    },
+    {
+      "key": "production/customer_batch_04.csv",
+      "source_clean_version_id": "mTOmolZus1uAGjeaL_s6sL8F..sojHYQ",
+      "restored_latest_version_id": "rXOABZA.5j5SBe0vmaWVkO0LL2xD_SQU"
+    },
+    {
+      "key": "production/customer_records.csv",
+      "source_clean_version_id": "uqK4V3yZ1vApKZU1HvKa4bL90BjYc4zA",
+      "restored_latest_version_id": "jZnky8dLJJ1R8jOXFF.HLpdljtm_awUu"
+    },
+    {
+      "key": "production/financial_q1.txt",
+      "source_clean_version_id": "zBhWzprTcJrsxiX2wLb9eQV4bbm1UsY5",
+      "restored_latest_version_id": "5y6VILIQCyiatVgqN9BordFaw7zbP5X2"
+    },
+    {
+      "key": "production/financial_q2.txt",
+      "source_clean_version_id": "1WCPyqpDVPanbuxb0lZzfFRl_.g_TE8t",
+      "restored_latest_version_id": "e55C8IePOAzk1NpuCiPemPISkn4VdTYC"
+    },
+    {
+      "key": "production/financial_q3.txt",
+      "source_clean_version_id": "k01B6z.aHhWtWwijHJVTToCyKUPsKL1Z",
+      "restored_latest_version_id": "KWHKfjvDzXKv31734yLN15oP4jaRTExi"
+    },
+    {
+      "key": "production/financial_q4.txt",
+      "source_clean_version_id": "Ykb5sHFUKYCCvswTyHdUmE1DGRCEOw6L",
+      "restored_latest_version_id": "3O.9fdQMs9tNEbwF_J48wDfyMyiVnEt0"
+    },
+    {
+      "key": "production/incident_runbook.txt",
+      "source_clean_version_id": "47gFi0hAnZSFx0oHcpB3P01m9fH3nJnT",
+      "restored_latest_version_id": "xDyUdhsIJeAKtX5apFF0REt7BkjrCAm8"
+    },
+    {
+      "key": "production/inventory_snapshot.csv",
+      "source_clean_version_id": "SkRGJ1pU8WIDlM1Sz7Semf_PciJZOi7l",
+      "restored_latest_version_id": "4u4uvRAXIeJxbxMatnxsF2ShRMNLj88k"
+    },
+    {
+      "key": "production/invoice_2026_01.csv",
+      "source_clean_version_id": "gfNI70G__wGqG.R3HvJapBvm2_pKxWzT",
+      "restored_latest_version_id": "zWSYmAcpBfQOQj7YvwXxx8FFWOZWS9HE"
+    },
+    {
+      "key": "production/invoice_2026_02.csv",
+      "source_clean_version_id": "p4rBBUtDR53waV3AqBHQWQLuMk.Niw3O",
+      "restored_latest_version_id": "lUA41GHAq_YyJv4VRUEmiqC_zfjKOSMG"
+    },
+    {
+      "key": "production/invoice_2026_03.csv",
+      "source_clean_version_id": "3nMMk8whOGBdv803cr6da6op7vgBjoCx",
+      "restored_latest_version_id": "VMbIoQy1wbB5aFxALvEhW0qf0ahpI75V"
+    }
+  ],
+  "integrity_verification": [
+    {
+      "key": "production/audit_summary_2026.txt",
+      "expected_sha256": "540932016a6408bf03cffc8d6b394f4da8d10cc8ae5f43b5a1f57d559fe2b1ec",
+      "actual_sha256": "540932016a6408bf03cffc8d6b394f4da8d10cc8ae5f43b5a1f57d559fe2b1ec",
+      "size_bytes": 418,
+      "restored_version_id": "AHCazdWtfnST2q0p6UKv.cIdXeCHDKu8",
+      "integrity_match": true
+    },
+    {
+      "key": "production/contract_01.txt",
+      "expected_sha256": "bdb6ee8451b8c1f62d374059c291529269cd6ff10fa3a0b89d03a5f170ad1a03",
+      "actual_sha256": "bdb6ee8451b8c1f62d374059c291529269cd6ff10fa3a0b89d03a5f170ad1a03",
+      "size_bytes": 603,
+      "restored_version_id": "K.E5I3KgZOx5o4_CP7TuArmkVMuzZWRw",
+      "integrity_match": true
+    },
+    {
+      "key": "production/contract_02.txt",
+      "expected_sha256": "23ee25dc56c5f1a827144123fddaf36dc1f664f80677ce911dda987e3997889f",
+      "actual_sha256": "23ee25dc56c5f1a827144123fddaf36dc1f664f80677ce911dda987e3997889f",
+      "size_bytes": 328,
+      "restored_version_id": "h3EjjMif1YxHflr.94gqDB_BMXPht7hy",
+      "integrity_match": true
+    },
+    {
+      "key": "production/contract_03.txt",
+      "expected_sha256": "1a33c3dbad0c11a601d5b7e9129e13ce8b8c06a4bde0be3e73bc46297b605d0f",
+      "actual_sha256": "1a33c3dbad0c11a601d5b7e9129e13ce8b8c06a4bde0be3e73bc46297b605d0f",
+      "size_bytes": 326,
+      "restored_version_id": "1b_8NDShu20SN6VFOwRvZNthI93TV8_v",
+      "integrity_match": true
+    },
+    {
+      "key": "production/contract_04.txt",
+      "expected_sha256": "78ff4573842c367785a2263fb0675819a74c5891bfc76b3a5a3b91eb41928933",
+      "actual_sha256": "78ff4573842c367785a2263fb0675819a74c5891bfc76b3a5a3b91eb41928933",
+      "size_bytes": 316,
+      "restored_version_id": "WT.FarQ5C2muTnViCOOQuBac9D.NUi7X",
+      "integrity_match": true
+    },
+    {
+      "key": "production/contract_05.txt",
+      "expected_sha256": "86f277ca867cc2216b27830e2d95627df8b25da092afd1758d5c700e4e39edb6",
+      "actual_sha256": "86f277ca867cc2216b27830e2d95627df8b25da092afd1758d5c700e4e39edb6",
+      "size_bytes": 325,
+      "restored_version_id": "rY0QHctOJrPhLQvE9_QpP.YqrZ0FbKGw",
+      "integrity_match": true
+    },
+    {
+      "key": "production/contract_06.txt",
+      "expected_sha256": "4358ca987aa9379a5015405d6c1a047b4d3b655c9419539df75ec1da4e507131",
+      "actual_sha256": "4358ca987aa9379a5015405d6c1a047b4d3b655c9419539df75ec1da4e507131",
+      "size_bytes": 297,
+      "restored_version_id": "ONFp1MPCY_bS6aMY4FhfPZ0fBZO_7EpW",
+      "integrity_match": true
+    },
+    {
+      "key": "production/customer_batch_02.csv",
+      "expected_sha256": "b62dd4a5760eef6f655cff3825f42d012503ddaef868d821934f7942609e2d4e",
+      "actual_sha256": "b62dd4a5760eef6f655cff3825f42d012503ddaef868d821934f7942609e2d4e",
+      "size_bytes": 287,
+      "restored_version_id": "31DqdKy_LsJMqyUHv0rCahRpCcP9XwBm",
+      "integrity_match": true
+    },
+    {
+      "key": "production/customer_batch_03.csv",
+      "expected_sha256": "9186120660dcedb911dd75e8c83ee8b985e768b184a53ec6ff97ac61862eede2",
+      "actual_sha256": "9186120660dcedb911dd75e8c83ee8b985e768b184a53ec6ff97ac61862eede2",
+      "size_bytes": 284,
+      "restored_version_id": "PYBHVSBksFPbjSmk40TbFC.pcbm1aB41",
+      "integrity_match": true
+    },
+    {
+      "key": "production/customer_batch_04.csv",
+      "expected_sha256": "f0b63bbd56ba22388f483e298a90f96d6442e937c0262c65984de2dea600c284",
+      "actual_sha256": "f0b63bbd56ba22388f483e298a90f96d6442e937c0262c65984de2dea600c284",
+      "size_bytes": 294,
+      "restored_version_id": "rXOABZA.5j5SBe0vmaWVkO0LL2xD_SQU",
+      "integrity_match": true
+    },
+    {
+      "key": "production/customer_records.csv",
+      "expected_sha256": "b9d2f0624bf69373e70fcc008fd4679d5e5fa735e879259ad59a68959ba8ac89",
+      "actual_sha256": "b9d2f0624bf69373e70fcc008fd4679d5e5fa735e879259ad59a68959ba8ac89",
+      "size_bytes": 394,
+      "restored_version_id": "jZnky8dLJJ1R8jOXFF.HLpdljtm_awUu",
+      "integrity_match": true
+    },
+    {
+      "key": "production/financial_q1.txt",
+      "expected_sha256": "440ea4f55974a26f20ce4fe349e71a218eb110ab639010ed56ee5260b0e8e0ca",
+      "actual_sha256": "440ea4f55974a26f20ce4fe349e71a218eb110ab639010ed56ee5260b0e8e0ca",
+      "size_bytes": 265,
+      "restored_version_id": "5y6VILIQCyiatVgqN9BordFaw7zbP5X2",
+      "integrity_match": true
+    },
+    {
+      "key": "production/financial_q2.txt",
+      "expected_sha256": "89b018d9e5280b48953eb979edaca0e85c90fdf4c28d4e244f790f2703f24f29",
+      "actual_sha256": "89b018d9e5280b48953eb979edaca0e85c90fdf4c28d4e244f790f2703f24f29",
+      "size_bytes": 265,
+      "restored_version_id": "e55C8IePOAzk1NpuCiPemPISkn4VdTYC",
+      "integrity_match": true
+    },
+    {
+      "key": "production/financial_q3.txt",
+      "expected_sha256": "d74f8061dcc43866377fa723594edcd5c8902d4ded49c23d53f7cc2e15de692f",
+      "actual_sha256": "d74f8061dcc43866377fa723594edcd5c8902d4ded49c23d53f7cc2e15de692f",
+      "size_bytes": 265,
+      "restored_version_id": "KWHKfjvDzXKv31734yLN15oP4jaRTExi",
+      "integrity_match": true
+    },
+    {
+      "key": "production/financial_q4.txt",
+      "expected_sha256": "d663e5a6a63be5d9fa6966f49e4c4ad4570efaeea6aeed1cf0747fcd00641554",
+      "actual_sha256": "d663e5a6a63be5d9fa6966f49e4c4ad4570efaeea6aeed1cf0747fcd00641554",
+      "size_bytes": 599,
+      "restored_version_id": "3O.9fdQMs9tNEbwF_J48wDfyMyiVnEt0",
+      "integrity_match": true
+    },
+    {
+      "key": "production/incident_runbook.txt",
+      "expected_sha256": "c37ee90df603f121c1d98a1a29832d081a17493737a2599427c6b83a686288ba",
+      "actual_sha256": "c37ee90df603f121c1d98a1a29832d081a17493737a2599427c6b83a686288ba",
+      "size_bytes": 416,
+      "restored_version_id": "xDyUdhsIJeAKtX5apFF0REt7BkjrCAm8",
+      "integrity_match": true
+    },
+    {
+      "key": "production/inventory_snapshot.csv",
+      "expected_sha256": "119276b18b8c2fba905e134a3084d276d8be4aa1bea2b924a0f040573be76400",
+      "actual_sha256": "119276b18b8c2fba905e134a3084d276d8be4aa1bea2b924a0f040573be76400",
+      "size_bytes": 269,
+      "restored_version_id": "4u4uvRAXIeJxbxMatnxsF2ShRMNLj88k",
+      "integrity_match": true
+    },
+    {
+      "key": "production/invoice_2026_01.csv",
+      "expected_sha256": "c9a464c801c58657a8d6d820531dad15452c9444310579c65466cd0e54f3a828",
+      "actual_sha256": "c9a464c801c58657a8d6d820531dad15452c9444310579c65466cd0e54f3a828",
+      "size_bytes": 252,
+      "restored_version_id": "zWSYmAcpBfQOQj7YvwXxx8FFWOZWS9HE",
+      "integrity_match": true
+    },
+    {
+      "key": "production/invoice_2026_02.csv",
+      "expected_sha256": "185b03fe39ae01cc3880b0bdda45a9ce8e146cf6626b5e9fd01132ff92a7a0f7",
+      "actual_sha256": "185b03fe39ae01cc3880b0bdda45a9ce8e146cf6626b5e9fd01132ff92a7a0f7",
+      "size_bytes": 255,
+      "restored_version_id": "lUA41GHAq_YyJv4VRUEmiqC_zfjKOSMG",
+      "integrity_match": true
+    },
+    {
+      "key": "production/invoice_2026_03.csv",
+      "expected_sha256": "026202ff39d6a3446aeded655afa0ba30f92bdb27d97e34afe1a3f1eacad0f01",
+      "actual_sha256": "026202ff39d6a3446aeded655afa0ba30f92bdb27d97e34afe1a3f1eacad0f01",
+      "size_bytes": 255,
+      "restored_version_id": "VMbIoQy1wbB5aFxALvEhW0qf0ahpI75V",
+      "integrity_match": true
+    }
+  ]
+}
