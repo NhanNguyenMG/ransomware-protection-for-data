@@ -45,6 +45,6 @@ ransomware-protection-for-data/
 | :--- | :---: | :--- | :---: |
 | **Tuần 1** | 11/12 | Khởi tạo repo, nghiên cứu dịch vụ, vẽ sơ đồ kiến trúc, dựng nền tảng (VPC, KMS, S3, AWS Backup opt-in) và gắn tags | Đã hoàn thành |
 | **Tuần 2** | 18/12 | Cấu hình Bucket Policy (giả lập MFA-Delete), triển khai AWS Backup Vault, viết và chạy script mô phỏng tấn công & khôi phục | Đã hoàn thành |
-| **Tuần 3** | 25/12 | Tích hợp CloudTrail (S3 Data Events), EventBridge, SNS Email và CloudWatch Alarm giám sát bất thường | Đang thực hiện |
-| **Tuần 4** | 01/01 | Kiểm thử tổng thể (đo MTTD, RTO, RPO), tối ưu chi phí, dọn dẹp tài nguyên, hoàn thiện báo cáo và video demo | Chưa bắt đầu |
+| **Tuần 3** | 25/12 | Tích hợp CloudTrail (S3 Data Events), EventBridge, SNS Email và CloudWatch Alarm giám sát bất thường | Đã hoàn thành |
+| **Tuần 4** | 01/01 | Kiểm thử tổng thể (đo MTTD, RTO, RPO), tối ưu chi phí, dọn dẹp tài nguyên, hoàn thiện báo cáo và video demo | Đang thực hiện |
 
