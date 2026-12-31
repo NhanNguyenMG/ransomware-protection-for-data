@@ -1,0 +1,6 @@
+SOFTWARE LICENSING CONTRACT #2026-003
+Vendor: Saigon FinTech Systems Co.
+Effective Date: 2026-03-10 | Expiry Date: 2028-03-09
+Scope: Enterprise accounting ledger module for 120 internal seats.
+Annual Fee: 180,000,000 VND | Support Tier: 24x7 Priority.
+Compliance Clause: All production exports must be encrypted with SSE-KMS.

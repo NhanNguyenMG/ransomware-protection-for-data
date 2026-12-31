@@ -1,0 +1,6 @@
+INFRASTRUCTURE MAINTENANCE CONTRACT #2026-005
+Provider: VietCloud Operations Ltd.
+Effective Date: 2026-05-01 | Term: 12 Months
+Deliverables: Monthly vulnerability scans, IAM least-privilege review, backup restore tests.
+Penalty Cap: 10% of quarterly invoice upon unverified recovery failure.
+Reference ID: VCO-2026-0501-SYN.

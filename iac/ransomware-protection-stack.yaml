@@ -1,0 +1,515 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  Ransomware Protection for Data (AWS Academy Learner Lab Edition):
+  Deploys VPC + S3 Gateway Endpoint, KMS CMK, S3 Versioning + SSE-KMS + Simulated MFA-Delete
+  Bucket Policy, AWS Backup Vault & Daily Plan (LabRole), CloudTrail S3 Data Events (Write-Only),
+  SNS Email Alerting, EventBridge Detection Rule (LabRole), and CloudWatch Logs/MetricFilter/Alarm.
+
+Parameters:
+  StudentId:
+    Type: String
+    Default: "24110290"
+    AllowedPattern: "^[0-9]{6,12}$"
+    Description: Student ID used to generate globally unique S3 bucket names and resource suffixes.
+
+  StackSuffix:
+    Type: String
+    Default: "cfn-2026"
+    AllowedPattern: "^[a-z0-9-]+$"
+    Description: Short lowercase suffix to avoid naming collisions with manually created lab resources.
+
+  AlertEmail:
+    Type: String
+    Default: "24110290@student.hcmute.edu.vn"
+    Description: Email address that receives SNS ransomware alerts and CloudWatch Alarm notifications.
+
+  LabRoleArn:
+    Type: String
+    Description: Pre-existing AWS Academy Learner Lab IAM Role ARN (e.g. arn:aws:iam::412337355379:role/LabRole).
+
+  ProjectTag:
+    Type: String
+    Default: "RansomwareProtection"
+    Description: Project tag value applied across all supported resources.
+
+  OwnerTag:
+    Type: String
+    Default: "24110290-24110301"
+    Description: Owner tag value identifying both team members.
+
+  AlarmThreshold:
+    Type: Number
+    Default: 3
+    MinValue: 1
+    Description: Minimum suspicious S3 write/delete/policy events within 1 minute to trigger CloudWatch Alarm.
+
+Resources:
+  # ============================================================================
+  # Network Foundation: VPC, Public Subnet, IGW, Route Table & S3 Gateway Endpoint
+  # ============================================================================
+  LabVpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.0.0.0/16
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+      Tags:
+        - Key: Name
+          Value: !Sub "ransomware-lab-vpc-${StackSuffix}"
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  LabInternetGateway:
+    Type: AWS::EC2::InternetGateway
+    Properties:
+      Tags:
+        - Key: Name
+          Value: !Sub "ransomware-lab-igw-${StackSuffix}"
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  LabVpcGatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      VpcId: !Ref LabVpc
+      InternetGatewayId: !Ref LabInternetGateway
+
+  LabPublicSubnet:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref LabVpc
+      CidrBlock: 10.0.0.0/20
+      AvailabilityZone: !Sub "${AWS::Region}a"
+      MapPublicIpOnLaunch: true
+      Tags:
+        - Key: Name
+          Value: !Sub "ransomware-lab-subnet-public1-${AWS::Region}a-${StackSuffix}"
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  LabPublicRouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref LabVpc
+      Tags:
+        - Key: Name
+          Value: !Sub "ransomware-lab-rtb-public-${StackSuffix}"
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  DefaultInternetRoute:
+    Type: AWS::EC2::Route
+    DependsOn: LabVpcGatewayAttachment
+    Properties:
+      RouteTableId: !Ref LabPublicRouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      GatewayId: !Ref LabInternetGateway
+
+  PublicSubnetRouteTableAssociation:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref LabPublicSubnet
+      RouteTableId: !Ref LabPublicRouteTable
+
+  S3GatewayEndpoint:
+    Type: AWS::EC2::VPCEndpoint
+    Properties:
+      VpcId: !Ref LabVpc
+      VpcEndpointType: Gateway
+      ServiceName: !Sub "com.amazonaws.${AWS::Region}.s3"
+      RouteTableIds:
+        - !Ref LabPublicRouteTable
+      Tags:
+        - Key: Name
+          Value: !Sub "ransomware-lab-vpce-s3-${StackSuffix}"
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  # ============================================================================
+  # Layer 1 & 2: KMS CMK, Protected S3 Bucket, Bucket Policy & AWS Backup
+  # ============================================================================
+  S3KmsKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: Symmetric CMK for S3 SSE-KMS and AWS Backup Vault encryption
+      Enabled: true
+      EnableKeyRotation: false
+      KeySpec: SYMMETRIC_DEFAULT
+      KeyUsage: ENCRYPT_DECRYPT
+      PendingWindowInDays: 7
+      KeyPolicy:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: EnableAccountRootPermissions
+            Effect: Allow
+            Principal:
+              AWS: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:root"
+            Action: "kms:*"
+            Resource: "*"
+          - Sid: AllowLabRoleAdministrationAndUsage
+            Effect: Allow
+            Principal:
+              AWS: !Ref LabRoleArn
+            Action:
+              - "kms:Create*"
+              - "kms:Describe*"
+              - "kms:Enable*"
+              - "kms:List*"
+              - "kms:Put*"
+              - "kms:Update*"
+              - "kms:Revoke*"
+              - "kms:Disable*"
+              - "kms:Get*"
+              - "kms:Delete*"
+              - "kms:TagResource"
+              - "kms:UntagResource"
+              - "kms:ScheduleKeyDeletion"
+              - "kms:CancelKeyDeletion"
+              - "kms:Encrypt"
+              - "kms:Decrypt"
+              - "kms:ReEncrypt*"
+              - "kms:GenerateDataKey*"
+            Resource: "*"
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  S3KmsKeyAlias:
+    Type: AWS::KMS::Alias
+    Properties:
+      AliasName: !Sub "alias/ransomware-lab-s3-key-${StackSuffix}"
+      TargetKeyId: !Ref S3KmsKey
+
+  ProtectedDataBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "ransomware-lab-data-${StudentId}-${StackSuffix}"
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      VersioningConfiguration:
+        Status: Enabled
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - BucketKeyEnabled: true
+            ServerSideEncryptionByDefault:
+              SSEAlgorithm: aws:kms
+              KMSMasterKeyID: !GetAtt S3KmsKey.Arn
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  ProtectedDataBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref ProtectedDataBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyPermanentVersionDeleteWithoutMFA
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:DeleteObjectVersion"
+            Resource: !Sub "${ProtectedDataBucket.Arn}/*"
+            Condition:
+              BoolIfExists:
+                "aws:MultiFactorAuthPresent": "false"
+          - Sid: DenySuspendVersioningWithoutMFA
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:PutBucketVersioning"
+            Resource: !GetAtt ProtectedDataBucket.Arn
+            Condition:
+              BoolIfExists:
+                "aws:MultiFactorAuthPresent": "false"
+
+  BackupVault:
+    Type: AWS::Backup::BackupVault
+    Properties:
+      BackupVaultName: !Sub "ransomware-backup-vault-${StackSuffix}"
+      EncryptionKeyArn: !GetAtt S3KmsKey.Arn
+      BackupVaultTags:
+        Project: !Ref ProjectTag
+        Owner: !Ref OwnerTag
+
+  S3BackupPlan:
+    Type: AWS::Backup::BackupPlan
+    Properties:
+      BackupPlan:
+        BackupPlanName: !Sub "ransomware-s3-backup-plan-${StackSuffix}"
+        BackupPlanRule:
+          - RuleName: daily-s3-backup-rule
+            TargetBackupVault: !Ref BackupVault
+            ScheduleExpression: "cron(0 5 * * ? *)"
+            StartWindowMinutes: 480
+            CompletionWindowMinutes: 10080
+            Lifecycle:
+              DeleteAfterDays: 7
+            RecoveryPointTags:
+              Project: !Ref ProjectTag
+              Owner: !Ref OwnerTag
+      BackupPlanTags:
+        Project: !Ref ProjectTag
+        Owner: !Ref OwnerTag
+
+  S3BackupSelection:
+    Type: AWS::Backup::BackupSelection
+    Properties:
+      BackupPlanId: !Ref S3BackupPlan
+      BackupSelection:
+        SelectionName: assign-ransomware-s3-bucket
+        IamRoleArn: !Ref LabRoleArn
+        Resources:
+          - !GetAtt ProtectedDataBucket.Arn
+
+  # ============================================================================
+  # Layer 3: CloudTrail S3 Data Events, SNS, EventBridge & CloudWatch Alarm
+  # ============================================================================
+  AuditLogBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "ransomware-lab-cloudtrail-logs-${StudentId}-${StackSuffix}"
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  AuditLogBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref AuditLogBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AWSCloudTrailAclCheck
+            Effect: Allow
+            Principal:
+              Service: cloudtrail.amazonaws.com
+            Action: "s3:GetBucketAcl"
+            Resource: !GetAtt AuditLogBucket.Arn
+          - Sid: AWSCloudTrailWrite
+            Effect: Allow
+            Principal:
+              Service: cloudtrail.amazonaws.com
+            Action: "s3:PutObject"
+            Resource: !Sub "${AuditLogBucket.Arn}/AWSLogs/${AWS::AccountId}/*"
+            Condition:
+              StringEquals:
+                "s3:x-amz-acl": bucket-owner-full-control
+
+  S3AuditTrail:
+    Type: AWS::CloudTrail::Trail
+    DependsOn: AuditLogBucketPolicy
+    Properties:
+      TrailName: !Sub "ransomware-s3-audit-trail-${StackSuffix}"
+      S3BucketName: !Ref AuditLogBucket
+      IsLogging: true
+      IsMultiRegionTrail: true
+      EnableLogFileValidation: true
+      EventSelectors:
+        - IncludeManagementEvents: true
+          ReadWriteType: WriteOnly
+          DataResources:
+            - Type: "AWS::S3::Object"
+              Values:
+                - !Sub "${ProtectedDataBucket.Arn}/"
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  AlertsSnsTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: !Sub "ransomware-alerts-topic-${StackSuffix}"
+      DisplayName: RansomwareAlert
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  AlertsEmailSubscription:
+    Type: AWS::SNS::Subscription
+    Properties:
+      TopicArn: !Ref AlertsSnsTopic
+      Protocol: email
+      Endpoint: !Ref AlertEmail
+
+  AlertsSnsTopicPolicy:
+    Type: AWS::SNS::TopicPolicy
+    Properties:
+      Topics:
+        - !Ref AlertsSnsTopic
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AllowAccountAndMonitoringServicesPublish
+            Effect: Allow
+            Principal:
+              Service:
+                - events.amazonaws.com
+                - cloudwatch.amazonaws.com
+            Action: "sns:Publish"
+            Resource: !Ref AlertsSnsTopic
+
+  AlertsLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/events/ransomware-s3-alerts-${StackSuffix}"
+      RetentionInDays: 7
+      LogGroupClass: STANDARD
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+  EventBridgeLogResourcePolicy:
+    Type: AWS::Logs::ResourcePolicy
+    Properties:
+      PolicyName: !Sub "EventBridgeToRansomwareLogs-${StackSuffix}"
+      PolicyDocument: !Sub >
+        {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Sid": "TrustEventsToStoreLogEvent",
+              "Effect": "Allow",
+              "Principal": { "Service": ["events.amazonaws.com", "delivery.logs.amazonaws.com"] },
+              "Action": ["logs:CreateLogStream", "logs:PutLogEvents"],
+              "Resource": "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/events/ransomware-s3-alerts-${StackSuffix}:*"
+            }
+          ]
+        }
+
+  RansomwareDetectionRule:
+    Type: AWS::Events::Rule
+    DependsOn:
+      - AlertsSnsTopicPolicy
+      - EventBridgeLogResourcePolicy
+    Properties:
+      Name: !Sub "detect-s3-ransomware-activity-${StackSuffix}"
+      Description: Detect suspicious S3 write, delete, copy, multipart upload, and policy tampering events
+      EventBusName: default
+      State: ENABLED
+      EventPattern:
+        source:
+          - aws.s3
+        detail-type:
+          - AWS API Call via CloudTrail
+        detail:
+          eventSource:
+            - s3.amazonaws.com
+          eventName:
+            - PutObject
+            - DeleteObject
+            - DeleteObjects
+            - CopyObject
+            - CompleteMultipartUpload
+            - PutBucketVersioning
+            - DeleteBucketPolicy
+            - PutBucketPolicy
+          requestParameters:
+            bucketName:
+              - !Ref ProtectedDataBucket
+      Targets:
+        - Id: SendAlertToSns
+          Arn: !Ref AlertsSnsTopic
+          RoleArn: !Ref LabRoleArn
+        - Id: WriteEventToCloudWatchLogs
+          Arn: !Sub "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:${AlertsLogGroup}"
+
+  S3SuspiciousWriteMetricFilter:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      FilterName: !Sub "S3RansomwareActivityFilter-${StackSuffix}"
+      LogGroupName: !Ref AlertsLogGroup
+      FilterPattern: '{ ($.detail.eventName = "PutObject") || ($.detail.eventName = "DeleteObject") || ($.detail.eventName = "DeleteObjects") || ($.detail.eventName = "CopyObject") || ($.detail.eventName = "CompleteMultipartUpload") || ($.detail.eventName = "PutBucketVersioning") || ($.detail.eventName = "DeleteBucketPolicy") || ($.detail.eventName = "PutBucketPolicy") }'
+      MetricTransformations:
+        - MetricNamespace: RansomwareProtectionLab
+          MetricName: S3SuspiciousWriteCount
+          MetricValue: "1"
+          Unit: Count
+
+  MassModificationAlarm:
+    Type: AWS::CloudWatch::Alarm
+    DependsOn: S3SuspiciousWriteMetricFilter
+    Properties:
+      AlarmName: !Sub "RansomwareMassModificationAlarm-${StackSuffix}"
+      AlarmDescription: Triggers when suspicious S3 write/delete/policy events meet or exceed threshold within 1 minute
+      Namespace: RansomwareProtectionLab
+      MetricName: S3SuspiciousWriteCount
+      Statistic: Sum
+      Period: 60
+      EvaluationPeriods: 1
+      DatapointsToAlarm: 1
+      Threshold: !Ref AlarmThreshold
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertsSnsTopic
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectTag
+        - Key: Owner
+          Value: !Ref OwnerTag
+
+Outputs:
+  VpcId:
+    Description: VPC ID of the ransomware lab network foundation
+    Value: !Ref LabVpc
+  S3GatewayEndpointId:
+    Description: S3 Gateway VPC Endpoint ID attached to public route table
+    Value: !Ref S3GatewayEndpoint
+  KmsKeyArn:
+    Description: Customer Managed KMS Key ARN
+    Value: !GetAtt S3KmsKey.Arn
+  ProtectedDataBucketName:
+    Description: Versioned and SSE-KMS encrypted S3 data bucket
+    Value: !Ref ProtectedDataBucket
+  AuditLogBucketName:
+    Description: Dedicated S3 bucket storing CloudTrail audit logs
+    Value: !Ref AuditLogBucket
+  BackupVaultName:
+    Description: Encrypted AWS Backup Vault name
+    Value: !Ref BackupVault
+  CloudTrailArn:
+    Description: CloudTrail Trail ARN monitoring S3 Data Events
+    Value: !GetAtt S3AuditTrail.Arn
+  SnsTopicArn:
+    Description: SNS Topic ARN for ransomware email alerts
+    Value: !Ref AlertsSnsTopic
+  EventBridgeRuleArn:
+    Description: EventBridge Rule ARN matching suspicious S3 events
+    Value: !GetAtt RansomwareDetectionRule.Arn
+  CloudWatchAlarmName:
+    Description: CloudWatch Alarm name detecting mass S3 modification
+    Value: !Ref MassModificationAlarm

@@ -1,0 +1,6 @@
+customer_id,full_name,segment,city,status
+CUST-1021,Truong Hoang Phuc,Enterprise,Ho Chi Minh City,Active
+CUST-1022,Mai Bao Tram,SMB,Vung Tau,Active
+CUST-1023,Ly Tuan Kiet,Enterprise,Ha Noi,Active
+CUST-1024,Cao Thao Vy,SMB,Da Lat,Active
+CUST-1025,Ngo Minh Tri,Enterprise,Ho Chi Minh City,Active

@@ -1,0 +1,6 @@
+customer_id,full_name,segment,city,status
+CUST-1011,Tran Minh Quan,Enterprise,Ho Chi Minh City,Active
+CUST-1012,Le Thu Ha,SMB,Ha Noi,Active
+CUST-1013,Pham Quoc Bao,Enterprise,Da Nang,Active
+CUST-1014,Nguyen Ngoc Anh,SMB,Can Tho,Active
+CUST-1015,Vo Hoang Nam,Enterprise,Binh Duong,Active

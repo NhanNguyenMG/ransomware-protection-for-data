@@ -1,0 +1,6 @@
+ANNUAL SECURITY & BACKUP AUDIT SUMMARY 2026
+1. S3 Block Public Access: Enabled across all production buckets.
+2. Server-Side Encryption: SSE-KMS with Customer Managed Key + Bucket Key.
+3. Versioning & Delete Protection: Active with explicit deny bucket policy.
+4. Backup Isolation: Daily snapshots stored in encrypted AWS Backup Vault.
+5. Monitoring: CloudTrail Data Events routed via EventBridge to SNS & CloudWatch.

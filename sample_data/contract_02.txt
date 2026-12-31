@@ -1,0 +1,6 @@
+SERVICE LEVEL AGREEMENT - CONTRACT #2026-002
+Client: Mekong Logistics JSC
+Effective Date: 2026-02-01 | Expiry Date: 2027-01-31
+Scope: Managed cloud storage backup and quarterly disaster recovery drills.
+SLA Commitment: 99.95% availability, RPO <= 24h, RTO <= 15 minutes.
+Monthly Retainer: 45,000,000 VND (synthetic lab record).

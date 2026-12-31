@@ -1,0 +1,148 @@
+{
+  "bucket": "ransomware-lab-data-24110290-2026",
+  "prefix": "production/",
+  "region": "us-east-1",
+  "captured_at_utc": "2026-12-23T07:40:02.872127+00:00",
+  "files": [
+    {
+      "key": "production/audit_summary_2026.txt",
+      "clean_version_id": "gLlmRBByWPLxreaiCPMp9jnBfS6V0DJN",
+      "size_bytes": 418,
+      "sha256": "540932016a6408bf03cffc8d6b394f4da8d10cc8ae5f43b5a1f57d559fe2b1ec",
+      "last_modified": "2026-12-23T07:02:45+00:00"
+    },
+    {
+      "key": "production/contract_01.txt",
+      "clean_version_id": "vW3pMd1Y53whM6IJpT738lntNeKfpPDj",
+      "size_bytes": 603,
+      "sha256": "bdb6ee8451b8c1f62d374059c291529269cd6ff10fa3a0b89d03a5f170ad1a03",
+      "last_modified": "2026-12-22T08:01:38+00:00"
+    },
+    {
+      "key": "production/contract_02.txt",
+      "clean_version_id": "tjfeUXCZcO97M459CqlgnLFkZunUv5k8",
+      "size_bytes": 328,
+      "sha256": "23ee25dc56c5f1a827144123fddaf36dc1f664f80677ce911dda987e3997889f",
+      "last_modified": "2026-12-23T07:02:46+00:00"
+    },
+    {
+      "key": "production/contract_03.txt",
+      "clean_version_id": "cbkKQL9xWbXaLZOpxMKARC69V4TauRyY",
+      "size_bytes": 326,
+      "sha256": "1a33c3dbad0c11a601d5b7e9129e13ce8b8c06a4bde0be3e73bc46297b605d0f",
+      "last_modified": "2026-12-23T07:02:45+00:00"
+    },
+    {
+      "key": "production/contract_04.txt",
+      "clean_version_id": "ZUHEslT.pCnGandH0sc4f2zyJP.iwm6X",
+      "size_bytes": 316,
+      "sha256": "78ff4573842c367785a2263fb0675819a74c5891bfc76b3a5a3b91eb41928933",
+      "last_modified": "2026-12-23T07:02:45+00:00"
+    },
+    {
+      "key": "production/contract_05.txt",
+      "clean_version_id": "EPrStMuNJ8Y.JldhV.RYG8oK.RRHkROM",
+      "size_bytes": 325,
+      "sha256": "86f277ca867cc2216b27830e2d95627df8b25da092afd1758d5c700e4e39edb6",
+      "last_modified": "2026-12-23T07:02:45+00:00"
+    },
+    {
+      "key": "production/contract_06.txt",
+      "clean_version_id": "o5d_C5cCG0sqPi362hm2S.VKM0e2sihE",
+      "size_bytes": 297,
+      "sha256": "4358ca987aa9379a5015405d6c1a047b4d3b655c9419539df75ec1da4e507131",
+      "last_modified": "2026-12-23T07:02:48+00:00"
+    },
+    {
+      "key": "production/customer_batch_02.csv",
+      "clean_version_id": "Bn8J_Lc396nXr6bdUcq_OcCgfynd2csZ",
+      "size_bytes": 287,
+      "sha256": "b62dd4a5760eef6f655cff3825f42d012503ddaef868d821934f7942609e2d4e",
+      "last_modified": "2026-12-23T07:02:48+00:00"
+    },
+    {
+      "key": "production/customer_batch_03.csv",
+      "clean_version_id": "j1uTi2VJMSgarfKOswy292aWz.kBuexd",
+      "size_bytes": 284,
+      "sha256": "9186120660dcedb911dd75e8c83ee8b985e768b184a53ec6ff97ac61862eede2",
+      "last_modified": "2026-12-23T07:02:48+00:00"
+    },
+    {
+      "key": "production/customer_batch_04.csv",
+      "clean_version_id": "mTOmolZus1uAGjeaL_s6sL8F..sojHYQ",
+      "size_bytes": 294,
+      "sha256": "f0b63bbd56ba22388f483e298a90f96d6442e937c0262c65984de2dea600c284",
+      "last_modified": "2026-12-23T07:02:48+00:00"
+    },
+    {
+      "key": "production/customer_records.csv",
+      "clean_version_id": "uqK4V3yZ1vApKZU1HvKa4bL90BjYc4zA",
+      "size_bytes": 394,
+      "sha256": "b9d2f0624bf69373e70fcc008fd4679d5e5fa735e879259ad59a68959ba8ac89",
+      "last_modified": "2026-12-22T08:01:38+00:00"
+    },
+    {
+      "key": "production/financial_q1.txt",
+      "clean_version_id": "zBhWzprTcJrsxiX2wLb9eQV4bbm1UsY5",
+      "size_bytes": 265,
+      "sha256": "440ea4f55974a26f20ce4fe349e71a218eb110ab639010ed56ee5260b0e8e0ca",
+      "last_modified": "2026-12-23T07:02:48+00:00"
+    },
+    {
+      "key": "production/financial_q2.txt",
+      "clean_version_id": "1WCPyqpDVPanbuxb0lZzfFRl_.g_TE8t",
+      "size_bytes": 265,
+      "sha256": "89b018d9e5280b48953eb979edaca0e85c90fdf4c28d4e244f790f2703f24f29",
+      "last_modified": "2026-12-23T07:02:51+00:00"
+    },
+    {
+      "key": "production/financial_q3.txt",
+      "clean_version_id": "k01B6z.aHhWtWwijHJVTToCyKUPsKL1Z",
+      "size_bytes": 265,
+      "sha256": "d74f8061dcc43866377fa723594edcd5c8902d4ded49c23d53f7cc2e15de692f",
+      "last_modified": "2026-12-23T07:02:51+00:00"
+    },
+    {
+      "key": "production/financial_q4.txt",
+      "clean_version_id": "Ykb5sHFUKYCCvswTyHdUmE1DGRCEOw6L",
+      "size_bytes": 599,
+      "sha256": "d663e5a6a63be5d9fa6966f49e4c4ad4570efaeea6aeed1cf0747fcd00641554",
+      "last_modified": "2026-12-22T08:01:38+00:00"
+    },
+    {
+      "key": "production/incident_runbook.txt",
+      "clean_version_id": "47gFi0hAnZSFx0oHcpB3P01m9fH3nJnT",
+      "size_bytes": 416,
+      "sha256": "c37ee90df603f121c1d98a1a29832d081a17493737a2599427c6b83a686288ba",
+      "last_modified": "2026-12-23T07:02:51+00:00"
+    },
+    {
+      "key": "production/inventory_snapshot.csv",
+      "clean_version_id": "SkRGJ1pU8WIDlM1Sz7Semf_PciJZOi7l",
+      "size_bytes": 269,
+      "sha256": "119276b18b8c2fba905e134a3084d276d8be4aa1bea2b924a0f040573be76400",
+      "last_modified": "2026-12-23T07:02:51+00:00"
+    },
+    {
+      "key": "production/invoice_2026_01.csv",
+      "clean_version_id": "gfNI70G__wGqG.R3HvJapBvm2_pKxWzT",
+      "size_bytes": 252,
+      "sha256": "c9a464c801c58657a8d6d820531dad15452c9444310579c65466cd0e54f3a828",
+      "last_modified": "2026-12-23T07:02:51+00:00"
+    },
+    {
+      "key": "production/invoice_2026_02.csv",
+      "clean_version_id": "p4rBBUtDR53waV3AqBHQWQLuMk.Niw3O",
+      "size_bytes": 255,
+      "sha256": "185b03fe39ae01cc3880b0bdda45a9ce8e146cf6626b5e9fd01132ff92a7a0f7",
+      "last_modified": "2026-12-23T07:02:53+00:00"
+    },
+    {
+      "key": "production/invoice_2026_03.csv",
+      "clean_version_id": "3nMMk8whOGBdv803cr6da6op7vgBjoCx",
+      "size_bytes": 255,
+      "sha256": "026202ff39d6a3446aeded655afa0ba30f92bdb27d97e34afe1a3f1eacad0f01",
+      "last_modified": "2026-12-23T07:02:53+00:00"
+    }
+  ]
+}

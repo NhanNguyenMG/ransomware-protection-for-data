@@ -1,0 +1,6 @@
+DATA PROCESSING ADDENDUM - CONTRACT #2026-004
+Partner: Thu Duc Retail Group
+Effective Date: 2026-04-15
+Obligations: Maintain immutable audit logs for minimum 90 days in production.
+Incident Notification Window: Within 1 hour of confirmed unauthorized write activity.
+Classification: Internal Synthetic Lab Document.
